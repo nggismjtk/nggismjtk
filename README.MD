@@ -84,17 +84,11 @@ I like working across the whole product process: analyzing requirements, designi
 
 ---
 
-<sub>05 / ACTIVITY</sub>
 
-### Most Used Languages
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=c97b84&height=6" width="80" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nggismjtk&layout=compact&hide_border=true&bg_color=00000000&title_color=c97b84&text_color=8b949e&hide_title=true" height="130" />
 
 ---
 
-<sub>06 / NOW</sub>
+<sub>05 / NOW</sub>
 
 ### What I'm up to
 
