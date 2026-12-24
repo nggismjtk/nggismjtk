@@ -13,7 +13,7 @@ I enjoy building digital products end to end, from understanding user needs to m
 **Information Technology Student**<br>
 Institut Teknologi Del · Diploma III
 
-[View My Work ↗](#projects) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/USERNAME-LINKEDIN) &nbsp;·&nbsp; [Email ↗](mailto:EMAIL-KAMU)
+[View My Work ↗](#projects) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/anggisimanjuntak) &nbsp;·&nbsp; [Email ↗](mailto: anggisimanjuntak105@gmail.com)
 
 </td>
 <td width="38%" align="center" valign="middle">
@@ -44,7 +44,7 @@ I like working across the whole product process: analyzing requirements, designi
 |---|---|
 | **Institut Teknologi Del** <br> Diploma III, Information Technology | 2024 – Present |
 | **Assistant** · Community Service Program <br> English literacy program for children at HKBP Sigumpar Sunday School, Toba | Dec 2026 |
-| **UI/UX Designer** · Ramos Badminton Center Website <br> Final Project I, team of four | 2025 |
+
 
 ---
 
@@ -76,10 +76,11 @@ I like working across the whole product process: analyzing requirements, designi
 
 | Project | Description | Role |
 |---|---|---|
+| [**Caldera Resto & Pool**](https://github.com/nggismjtk) | Web and mobile information system for a restaurant and pool | UI/UX Designer & QA |
 | [**Ramos Badminton Center**](https://github.com/nggismjtk) | Online court booking website for a local badminton center | UI/UX Designer |
 | [**Palm FFB Ripeness Detection**](https://github.com/nggismjtk) | Cross-domain benchmark of RF-DETR and YOLO for palm fruit ripeness | Team member |
 | [**Face Recognition Attendance**](https://github.com/nggismjtk/Sistem-Kehadiran-dengan-Pengenalan-Wajah) | Attendance system using face recognition | Team member |
-| [**AI Coursework**](https://github.com/nggismjtk) | Weekly Artificial Intelligence assignments, Week 1–12 | Individual |
+
 
 ---
 
