@@ -7,23 +7,21 @@
 ```js
 const anggi = {
   studying: "Information Technology @ Institut Teknologi Del",
-  role: "UI/UX Designer",
-  learning: ["Quality Assurance", "Data Analysis", "AI"],
-  currentlyLookingFor: "Internship 🎀",
+  learning: ["Quality Assurance", "Data Analysis", "AI", "UI/UX"]",
 };
 ```
 
-### 💗 A little about me
+###  A little about me
 
-- 🎨 I like designing interfaces that feel simple and easy to use
-- 🔍 I enjoy finding bugs and making sure things work the way they should
-- 📊 I'm curious about how data and AI can help solve real problems
-- 🌱 Always learning something new, one project at a time
+- I like designing interfaces that feel simple and easy to use
+- I enjoy finding bugs and making sure things work the way they should
+- I'm curious about how data and AI can help solve real problems
+
 
 ### 📂 Things I've worked on
 
 <details>
-<summary><b>🏸 Ramos Badminton Center Website</b> · UI/UX Designer</summary>
+<summary><b> Ramos Badminton Center Website</b> · UI/UX Designer</summary>
 <br>
 An online court booking website for a local badminton center, so customers can check available courts and book without messaging the staff. I designed the user and admin interfaces.
 <br><br>
@@ -31,7 +29,7 @@ An online court booking website for a local badminton center, so customers can c
 </details>
 
 <details>
-<summary><b>🌴 Palm FFB Ripeness Detection</b> · Computer Vision</summary>
+<summary><b> Palm FFB Ripeness Detection</b> · Computer Vision</summary>
 <br>
 A cross-domain benchmark comparing RF-DETR and YOLO for detecting palm oil fruit ripeness across factory and plantation datasets.
 <br><br>
@@ -39,7 +37,7 @@ A cross-domain benchmark comparing RF-DETR and YOLO for detecting palm oil fruit
 </details>
 
 <details>
-<summary><b>🙂 Face Recognition Attendance System</b> · AI</summary>
+<summary><b> Face Recognition Attendance System</b> · AI</summary>
 <br>
 An attendance system that records presence using face recognition.
 <br><br>
@@ -47,14 +45,14 @@ An attendance system that records presence using face recognition.
 </details>
 
 <details>
-<summary><b>🤖 Artificial Intelligence Coursework</b> · Week 1–12</summary>
+<summary><b> Artificial Intelligence Coursework</b> · Week 1–12</summary>
 <br>
 My weekly assignments for the Artificial Intelligence course.
 <br><br>
 🔗 <a href="https://github.com/nggismjtk">View repository</a>
 </details>
 
-### 🧰 My toolbox
+###  My toolbox
 
 ![Figma](https://img.shields.io/badge/Figma-ff6b9d?style=for-the-badge&logo=figma&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-ff6b9d?style=for-the-badge&logo=python&logoColor=white)
