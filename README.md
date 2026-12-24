@@ -1,4 +1,4 @@
-## 🌸 Hello, I'm Anggi!
+## 🌸 Hello, I'm Anggi Simanjuntak!
 
 ![Profile views](https://komarev.com/ghpvc/?username=nggismjtk&color=ff6b9d&style=flat-square&label=profile+views)
 ![Institut Teknologi Del](https://img.shields.io/badge/Student-Institut%20Teknologi%20Del-ff6b9d?style=flat-square)
