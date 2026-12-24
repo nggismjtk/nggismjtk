@@ -13,7 +13,7 @@ I enjoy building digital products end to end, from understanding user needs to m
 **Information Technology Student**<br>
 Institut Teknologi Del · Diploma III
 
-[View My Work ↗](#projects) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/anggisimanjuntak) &nbsp;·&nbsp; [Email ↗](mailto: anggisimanjuntak105@gmail.com)
+[View My Work ↗](#projects) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/anggisimanjuntak) &nbsp;·&nbsp; [Email ↗](mailto:anggisimanjuntak105@gmail.com)
 
 </td>
 <td width="38%" align="center" valign="middle">
