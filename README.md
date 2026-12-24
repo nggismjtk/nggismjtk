@@ -44,13 +44,7 @@ An attendance system that records presence using face recognition.
 🔗 <a href="https://github.com/nggismjtk/Sistem-Kehadiran-dengan-Pengenalan-Wajah">View repository</a>
 </details>
 
-<details>
-<summary><b> Artificial Intelligence Coursework</b> · Week 1–12</summary>
-<br>
-My weekly assignments for the Artificial Intelligence course.
-<br><br>
-🔗 <a href="https://github.com/nggismjtk">View repository</a>
-</details>
+
 
 ###  My toolbox
 
