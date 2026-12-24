@@ -6,14 +6,14 @@
 
 # Anggi Simanjuntak.
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1400&color=C97B84&vCenter=true&width=380&lines=UI%2FUX+Designer;QA+Enthusiast;Data+%26+AI+Learner" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1400&color=C97B84&vCenter=true&width=380&lines=UI%2FUX+Designer;Data+Analyst;System+Analyst;QA+Engineer;Web+Developer" />
 
-I design clean, user-friendly interfaces and care about making sure products work the way people expect.
+I enjoy building digital products end to end, from understanding user needs to making sure everything works as it should.
 
 **Information Technology Student**<br>
 Institut Teknologi Del · Diploma III
 
-[View My Work ↗](#-projects) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/USERNAME-LINKEDIN) &nbsp;·&nbsp; [Email ↗](mailto:EMAIL-KAMU)
+[View My Work ↗](#projects) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/USERNAME-LINKEDIN) &nbsp;·&nbsp; [Email ↗](mailto:EMAIL-KAMU)
 
 </td>
 <td width="38%" align="center" valign="middle">
@@ -30,7 +30,7 @@ Institut Teknologi Del · Diploma III
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=c97b84&height=6" width="80" />
 
-I focus on **UI/UX design**, turning ideas and user needs into interfaces that are simple and easy to use. Alongside design, I'm building skills in **Quality Assurance**, **data analysis**, and **AI**, so I can understand products from how they look to how well they work.
+I like working across the whole product process: analyzing requirements, designing interfaces, building web applications, testing for quality, and turning data into insights. I'm open to roles in **UI/UX Design**, **Data Analysis**, **System Analysis**, **Quality Assurance**, and **Web Development**, and I'm always looking to learn from real projects and teams.
 
 ---
 
@@ -54,19 +54,23 @@ I focus on **UI/UX design**, turning ideas and user needs into interfaces that a
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=c97b84&height=6" width="80" />
 
-**Design** &nbsp; ![Figma](https://img.shields.io/badge/Figma-1a1a1a?style=flat-square&logo=figma&logoColor=white)
+**Languages** &nbsp; ![PHP](https://img.shields.io/badge/PHP-1a1a1a?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-1a1a1a?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1a1a1a?style=flat-square&logo=css3&logoColor=white)
 
-**Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-1a1a1a?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1a1a1a?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=white)
+**Frameworks** &nbsp; ![Laravel](https://img.shields.io/badge/Laravel-1a1a1a?style=flat-square&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=white)
 
-**Data & AI** &nbsp; ![MySQL](https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-1a1a1a?style=flat-square&logo=yolo&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-1a1a1a?style=flat-square&logo=jupyter&logoColor=white)
+**Databases** &nbsp; ![MySQL](https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1a1a?style=flat-square&logo=postgresql&logoColor=white)
 
-**Workflow** &nbsp; ![Git](https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1a1a1a?style=flat-square&logo=github&logoColor=white)
+**Data & BI** &nbsp; ![Power BI](https://img.shields.io/badge/Power%20BI-1a1a1a?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-1a1a1a?style=flat-square&logo=tableau&logoColor=white) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-1a1a1a?style=flat-square&logo=looker&logoColor=white)
+
+**Design** &nbsp; ![Figma](https://img.shields.io/badge/Figma-1a1a1a?style=flat-square&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-1a1a1a?style=flat-square)
+
+**Cloud & Tools** &nbsp; ![AWS](https://img.shields.io/badge/AWS-1a1a1a?style=flat-square) ![VS Code](https://img.shields.io/badge/VS%20Code-1a1a1a?style=flat-square) ![Git](https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1a1a1a?style=flat-square&logo=github&logoColor=white)
 
 ---
 
 <sub>04 / SELECTED WORK</sub>
 
-### 📁 Projects
+### Projects
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=c97b84&height=6" width="80" />
 
@@ -95,11 +99,14 @@ I focus on **UI/UX design**, turning ideas and user needs into interfaces that a
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=c97b84&height=6" width="80" />
 
--  Building a UI/UX portfolio with case studies
--  Learning manual and automated software testing
--  Practicing data analysis with Python and SQL
--  Languages: Indonesian, English
+- Building a portfolio of design, data, and web projects
+- Learning manual and automated software testing
+- Creating dashboards with Power BI, Tableau, and Looker Studio
+- Developing web applications with Laravel and React
+- Exploring cloud basics with AWS
+- Languages: Indonesian, English
 
 ---
 
-<p align="center"><sub>Currently open to internship opportunities in UI/UX Design, Quality Assurance, and Data Analysis.</sub></p>
+<p align="center"><sub>Currently open to internship opportunities in UI/UX Design, Data Analysis, System Analysis, Quality Assurance, and Web Development.</sub></p>
+
