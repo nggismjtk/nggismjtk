@@ -96,9 +96,9 @@ I focus on **UI/UX design**, turning ideas and user needs into interfaces that a
 <img src="https://capsule-render.vercel.app/api?type=rect&color=c97b84&height=6" width="80" />
 
 -  Building a UI/UX portfolio with case studies
-- Learning manual and automated software testing
-- Practicing data analysis with Python and SQL
-- Languages: Indonesian, English
+-  Learning manual and automated software testing
+-  Practicing data analysis with Python and SQL
+-  Languages: Indonesian, English
 
 ---
 
